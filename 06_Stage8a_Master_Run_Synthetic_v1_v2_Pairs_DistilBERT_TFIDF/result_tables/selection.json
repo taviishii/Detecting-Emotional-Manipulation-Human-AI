@@ -1,0 +1,415 @@
+{
+  "rule": "Candidates: 24 TF-IDF runs, 8 DistilBERT cells (statistic = median over 5 seeds), 8 DistilBERT 5-seed ensembles. Rank on DEV only by (1) target met on dev, (2) dev best precision at recall >= 0.60, (3) dev AP. Test verdict: a run/ensemble meets the target if it met it on dev and test P >= 0.60 and test R >= 0.60 at the frozen threshold; a DistilBERT cell meets it if >= 3 of 5 seeds do. Confirmation: pooled out-of-fold grouped-CV precision and recall at inner-calibrated thresholds both >= 0.60 for the same configuration.",
+  "selected": {
+    "candidate": "distilbert_ens5__C__ctx5__sens",
+    "kind": "distilbert_ensemble",
+    "model": "distilbert_ens5",
+    "arm": "C_real+v2.0",
+    "ctx": 5,
+    "dev_met": false,
+    "dev_best_p_at_r60": 0.21153846153846154,
+    "dev_ap": 0.3074084763027411
+  },
+  "ranking": [
+    {
+      "candidate": "distilbert_ens5__C__ctx5__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "C_real+v2.0",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.21153846153846154,
+      "dev_ap": 0.3074084763027411
+    },
+    {
+      "candidate": "distilbert__C__ctx5__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "C_real+v2.0",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.176,
+      "dev_ap": 0.273240509477929
+    },
+    {
+      "candidate": "distilbert_ens5__D__ctx5__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.176,
+      "dev_ap": 0.2508442854015828
+    },
+    {
+      "candidate": "distilbert_ens5__A__ctx5__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "A_real_only",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.15827338129496402,
+      "dev_ap": 0.20027594019763
+    },
+    {
+      "candidate": "distilbert__B__ctx5__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "B_real+v1",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.15822784810126583,
+      "dev_ap": 0.23964362169983205
+    },
+    {
+      "candidate": "distilbert__D__ctx5__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.1527777777777778,
+      "dev_ap": 0.260257745133489
+    },
+    {
+      "candidate": "distilbert_ens5__B__ctx5__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "B_real+v1",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.1476510067114094,
+      "dev_ap": 0.25132090402883905
+    },
+    {
+      "candidate": "distilbert__A__ctx5__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "A_real_only",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.13333333333333333,
+      "dev_ap": 0.19222808665600133
+    },
+    {
+      "candidate": "distilbert_ens5__B__ctx0__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "B_real+v1",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.10762331838565023,
+      "dev_ap": 0.19123487775254214
+    },
+    {
+      "candidate": "distilbert_ens5__C__ctx0__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "C_real+v2.0",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.10628019323671498,
+      "dev_ap": 0.20983157357149493
+    },
+    {
+      "candidate": "tfidf_lr_cw__B__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "B_real+v1",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.10138248847926268,
+      "dev_ap": 0.12696415093583166
+    },
+    {
+      "candidate": "tfidf_lr__A__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "A_real_only",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.1,
+      "dev_ap": 0.09337008740220756
+    },
+    {
+      "candidate": "tfidf_lr__C__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "C_real+v2.0",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.09821428571428571,
+      "dev_ap": 0.09673530354548134
+    },
+    {
+      "candidate": "tfidf_lr_cw__C__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "C_real+v2.0",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.09583333333333334,
+      "dev_ap": 0.09882690795955078
+    },
+    {
+      "candidate": "distilbert__B__ctx0__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "B_real+v1",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.09361702127659574,
+      "dev_ap": 0.18532119575520442
+    },
+    {
+      "candidate": "distilbert__C__ctx0__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "C_real+v2.0",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.09243697478991597,
+      "dev_ap": 0.2026614574245544
+    },
+    {
+      "candidate": "tfidf_lr__B__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "B_real+v1",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.09090909090909091,
+      "dev_ap": 0.1360076361932217
+    },
+    {
+      "candidate": "distilbert_ens5__D__ctx0__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.08943089430894309,
+      "dev_ap": 0.19259431893492412
+    },
+    {
+      "candidate": "tfidf_lr__D__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.08914728682170543,
+      "dev_ap": 0.09047287556230732
+    },
+    {
+      "candidate": "distilbert__D__ctx0__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.0873015873015873,
+      "dev_ap": 0.18240365360790292
+    },
+    {
+      "candidate": "tfidf_lr_cw__A__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "A_real_only",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.0873015873015873,
+      "dev_ap": 0.09839298347551925
+    },
+    {
+      "candidate": "tfidf_svm_cw__C__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "C_real+v2.0",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.0859375,
+      "dev_ap": 0.09508503949632208
+    },
+    {
+      "candidate": "tfidf_lr_cw__D__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.08494208494208494,
+      "dev_ap": 0.09089864260593107
+    },
+    {
+      "candidate": "tfidf_svm_cw__B__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "B_real+v1",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.08365019011406843,
+      "dev_ap": 0.09952042348497134
+    },
+    {
+      "candidate": "tfidf_svm_cw__D__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.07612456747404844,
+      "dev_ap": 0.09122340386824189
+    },
+    {
+      "candidate": "distilbert_ens5__A__ctx0__sens",
+      "kind": "distilbert_ensemble",
+      "model": "distilbert_ens5",
+      "arm": "A_real_only",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.07482993197278912,
+      "dev_ap": 0.18158408564710837
+    },
+    {
+      "candidate": "tfidf_svm_cw__A__ctx5__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "A_real_only",
+      "ctx": 5,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.07432432432432433,
+      "dev_ap": 0.09473507565928825
+    },
+    {
+      "candidate": "distilbert__A__ctx0__cell",
+      "kind": "distilbert_cell",
+      "model": "distilbert",
+      "arm": "A_real_only",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.0696969696969697,
+      "dev_ap": 0.15803818603026792
+    },
+    {
+      "candidate": "tfidf_lr__C__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "C_real+v2.0",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.06451612903225806,
+      "dev_ap": 0.13561490058814435
+    },
+    {
+      "candidate": "tfidf_svm_cw__B__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "B_real+v1",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05945945945945946,
+      "dev_ap": 0.11797199748287458
+    },
+    {
+      "candidate": "tfidf_lr__D__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05869074492099323,
+      "dev_ap": 0.13569119625651677
+    },
+    {
+      "candidate": "tfidf_lr_cw__B__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "B_real+v1",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.057279236276849645,
+      "dev_ap": 0.14814758235277992
+    },
+    {
+      "candidate": "tfidf_lr__B__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "B_real+v1",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05641025641025641,
+      "dev_ap": 0.17992869468651354
+    },
+    {
+      "candidate": "tfidf_lr_cw__D__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05567010309278351,
+      "dev_ap": 0.11158840736944456
+    },
+    {
+      "candidate": "tfidf_lr_cw__C__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "C_real+v2.0",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.055299539170506916,
+      "dev_ap": 0.11026569454811173
+    },
+    {
+      "candidate": "tfidf_svm_cw__D__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "D_real+v2.0_reviewed",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05466970387243736,
+      "dev_ap": 0.12609491401729422
+    },
+    {
+      "candidate": "tfidf_lr__A__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr",
+      "arm": "A_real_only",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05405405405405406,
+      "dev_ap": 0.09508146551253137
+    },
+    {
+      "candidate": "tfidf_svm_cw__C__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "C_real+v2.0",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.053691275167785234,
+      "dev_ap": 0.10795087867181755
+    },
+    {
+      "candidate": "tfidf_lr_cw__A__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_lr_cw",
+      "arm": "A_real_only",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.05054945054945055,
+      "dev_ap": 0.08894857134244187
+    },
+    {
+      "candidate": "tfidf_svm_cw__A__ctx0__s42",
+      "kind": "tfidf_run",
+      "model": "tfidf_svm_cw",
+      "arm": "A_real_only",
+      "ctx": 0,
+      "dev_met": false,
+      "dev_best_p_at_r60": 0.044897959183673466,
+      "dev_ap": 0.08757910974179255
+    }
+  ]
+}

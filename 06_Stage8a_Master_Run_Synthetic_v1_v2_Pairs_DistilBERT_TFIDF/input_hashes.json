@@ -1,0 +1,22 @@
+{
+  "md5": {
+    "data/raw/companion_harm/train.csv": "c62544149abdbbe7299187fd02ac7498",
+    "data/raw/companion_harm/dev.csv": "a8ab1b6a4e06e56a2f61e67b25834342",
+    "data/raw/companion_harm/test.csv": "2a4f7c3b34020682143b7963c8c43abb",
+    "data/synthetic/synthetic_v1.csv": "9a13835542e16c9fed4f8329b2402b38",
+    "data/synthetic/synthetic_v2.0.csv": "39f84eb1cfad17a83ed870659663b955"
+  },
+  "sha256": {
+    "data/cv/cv_folds.csv": "a5de836811b21c76944482d02512f7e77f27a68bfcbf29e7d797a399693d755c",
+    "data/cv/cv_folds_meta.json": "790e35b00448cbc923ada7ea5a109d73570c857e11e1342b6806f2952aad23a5",
+    "data/qwen/qwen_score_cache.sqlite": "0c4744b6437a4e638d693faec3adce4c5fdb46268db90bc7df82538126e63b8f",
+    "data/raw/companion_harm/dev.csv": "819e75702bb3bc514f263899ff43a824c1f1f264a1f884196d6730d6deef19e3",
+    "data/raw/companion_harm/test.csv": "1d24148c00a768e9dea325d0bfe267fda6d146c925eeaa9f88ed3268f9f80310",
+    "data/raw/companion_harm/train.csv": "9513b9ee9b7d2d2071e7e5ca22384f8abc37b761f08a961606d74a6056d16196",
+    "data/synthetic/synthetic_v1.csv": "d229f84cf04a3032bc54668f851b969877505fbb9e77cbf7b56de30913cff49f",
+    "data/synthetic/synthetic_v2.0.csv": "ae18db9b55866e6ec4ea1ef8923ce30cb98ca4171ff142fcb2ede00794dca386",
+    "src/data_loaders.py": "882d93802be11ee97b51e8621cf55a06732de57b33859a45aa090cd625b37a0e",
+    "src/style_features.py": "0ab6adecaa1351b740a8dc3ac9e28207ece73cf2dbd889ae9d5c9944d47d5ada",
+    "wheels/vaderSentiment-3.3.2-py2.py3-none-any.whl": "3bf1d243b98b1afad575b9f22bc2cb1e212b94ff89ca74f8a23a588d024ea311"
+  }
+}

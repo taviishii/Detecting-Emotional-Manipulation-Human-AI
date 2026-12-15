@@ -1,0 +1,26 @@
+{
+  "selected": "distilbert_ens5__C__ctx5__sens",
+  "selection_kind": "distilbert_ensemble",
+  "dev_met": false,
+  "test": {
+    "kind": "distilbert_ensemble",
+    "dev_met": false,
+    "threshold": 0.82664395570755,
+    "operating_point": "fallback_maxF1_target_not_met",
+    "test_precision": 0.7142857142857143,
+    "test_recall": 0.2857142857142857,
+    "test_f1": 0.40816326530612246,
+    "test_precision_wilson95": [
+      0.45350915474002584,
+      0.8827862143729825
+    ],
+    "test_recall_wilson95": [
+      0.16326536162242042,
+      0.45054934997629326
+    ],
+    "meets_target_on_test": false
+  },
+  "cv": "pooled P=0.199, R=0.230 over 25 folds (0 folds met 60/60 on inner calibration; 0 met it on the outer fold); meets: False [single-seed CV of the cell; the 5-seed ensemble itself is not cross-validated]",
+  "overall": "TARGET NOT MET ON DEV: no configuration reached precision >= 0.60 and recall >= 0.60 on dev; no target claim is made",
+  "later_stage": "Best DistilBERT median dev precision at recall >= 0.60 = 0.176; seeds meeting 60/60 on dev = 0. Plan section 8 criterion for proposing DeBERTa-v3-base is NOT met."
+}

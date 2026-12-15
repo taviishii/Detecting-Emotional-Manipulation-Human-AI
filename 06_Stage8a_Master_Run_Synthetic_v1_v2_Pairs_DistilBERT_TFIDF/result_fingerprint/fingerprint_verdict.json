@@ -1,0 +1,149 @@
+{
+  "rule": "For each augmented arm X vs A, primary cell (DistilBERT, 5 turns, seed-averaged scores, real TEST replies):\n  F1 style coupling: delta Spearman(score, synthetic-likeness) among real test negatives (X minus A); positive if the 95% cluster-bootstrap CI lies entirely above 0.\n  F2 gain attribution: Spearman(score_X - score_A, synthetic-likeness) among real test negatives; positive if its 95% cluster-bootstrap CI lies entirely above 0.\n  F3 cross-set probe: at each seed's frozen dev threshold, flag rate on UNSEEN synthetic benign replies (B: v2.0; C/D: v1) exceeds the flag rate on real test benign replies (one-sided Fisher exact p < 0.05 on seed-pooled counts) AND exceeds arm A's flag rate on the same synthetic set.\nFingerprint check is NEGATIVE for X only if F1, F2 and F3 are all not positive.",
+  "by_cell": {
+    "distilbert|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "distilbert|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false
+    },
+    "distilbert|ctx0|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false
+    },
+    "distilbert|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false
+    },
+    "distilbert|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false
+    },
+    "distilbert|ctx5|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr|ctx0|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr|ctx5|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr_cw|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr_cw|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr_cw|ctx0|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr_cw|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr_cw|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_lr_cw|ctx5|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_svm_cw|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_svm_cw|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_svm_cw|ctx0|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_svm_cw|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false
+    },
+    "tfidf_svm_cw|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true
+    },
+    "tfidf_svm_cw|ctx5|D_real+v2.0_reviewed": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true
+    }
+  }
+}

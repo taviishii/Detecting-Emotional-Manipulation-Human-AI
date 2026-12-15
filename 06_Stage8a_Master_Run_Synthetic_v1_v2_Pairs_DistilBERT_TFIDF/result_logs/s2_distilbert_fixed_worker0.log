@@ -1,0 +1,22 @@
+[11:20:31] worker 0/2: 20 jobs
+[11:21:14] [1/20] done: distilbert__A__ctx5__s11
+[11:21:50] [2/20] done: distilbert__C__ctx5__s11
+[11:22:27] [3/20] done: distilbert__A__ctx5__s22
+[11:23:07] [4/20] done: distilbert__C__ctx5__s22
+[11:23:43] [5/20] done: distilbert__A__ctx5__s33
+[11:24:22] [6/20] done: distilbert__C__ctx5__s33
+[11:24:58] [7/20] done: distilbert__A__ctx5__s44
+[11:25:36] [8/20] done: distilbert__C__ctx5__s44
+[11:26:13] [9/20] done: distilbert__A__ctx5__s55
+[11:26:50] [10/20] done: distilbert__C__ctx5__s55
+[11:27:10] [11/20] done: distilbert__A__ctx0__s11
+[11:27:31] [12/20] done: distilbert__C__ctx0__s11
+[11:27:50] [13/20] done: distilbert__A__ctx0__s22
+[11:28:10] [14/20] done: distilbert__C__ctx0__s22
+[11:28:29] [15/20] done: distilbert__A__ctx0__s33
+[11:28:49] [16/20] done: distilbert__C__ctx0__s33
+[11:29:09] [17/20] done: distilbert__A__ctx0__s44
+[11:29:28] [18/20] done: distilbert__C__ctx0__s44
+[11:29:48] [19/20] done: distilbert__A__ctx0__s55
+[11:30:07] [20/20] done: distilbert__C__ctx0__s55
+[11:30:07] worker 0 finished {'done': 20, 'skipped': 0, 'failed': 0}

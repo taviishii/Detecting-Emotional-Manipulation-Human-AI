@@ -1,0 +1,12 @@
+{
+  "detector": "char_wb 2-5 TF-IDF + style features, class-balanced LR, trained on train replies only",
+  "grouped_cv_auc_real_vs_synthetic": {
+    "all": 0.9113951435642708,
+    "v1": 0.9577326919694409,
+    "v2.0": 0.8266072890356616
+  },
+  "mean_likeness_real_test_by_class": {
+    "0": 0.1547671421257563,
+    "1": 0.31257894065112146
+  }
+}

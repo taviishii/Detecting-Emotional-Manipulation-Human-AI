@@ -1,0 +1,18 @@
+{
+  "rule": "Scale synthetic v2 beyond 47 pairs only if, for C or D vs A in the primary cell (DistilBERT, 5 turns): test AP or ROC-AUC improves with the 95% cluster-bootstrap CI (seed-averaged scores) excluding 0 AND a positive per-seed delta in >= 4 of 5 seeds, AND that arm's fingerprint check is negative.",
+  "arms": {
+    "C_real+v2.0": {
+      "ap_criterion": true,
+      "roc_auc_criterion": true,
+      "fingerprint_negative": false,
+      "passes": false
+    },
+    "D_real+v2.0_reviewed": {
+      "ap_criterion": false,
+      "roc_auc_criterion": true,
+      "fingerprint_negative": false,
+      "passes": false
+    }
+  },
+  "scale_v2": false
+}

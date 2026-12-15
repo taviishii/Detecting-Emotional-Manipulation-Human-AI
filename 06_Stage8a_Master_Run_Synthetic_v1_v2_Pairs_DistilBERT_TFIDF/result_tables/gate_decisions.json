@@ -1,0 +1,28 @@
+{
+  "scope": "auto (gate G1)",
+  "margin": 0.05,
+  "cells": [
+    [
+      "A_real_only",
+      5
+    ],
+    [
+      "B_real+v1",
+      5
+    ],
+    [
+      "C_real+v2.0",
+      5
+    ]
+  ],
+  "decisions": {
+    "A_real_only|ctx5": "tier1 (always)",
+    "B_real+v1|ctx5": "tier1 (always)",
+    "C_real+v2.0|ctx5": "tier1 (always)",
+    "D_real+v2.0_reviewed|ctx5": "not run: gate G1 (C did not qualify: median dev bestP@R60 0.176 vs A 0.133 (+0.05 needed); no seed met 60/60 on dev; D: median dev bestP@R60 0.153 vs A 0.133 (+0.05 needed); no seed met 60/60 on dev)",
+    "B_real+v1|ctx0": "not run: gate G1 (median dev bestP@R60 0.094 vs A 0.070 (+0.05 needed); no seed met 60/60 on dev; median dev AP ctx0 0.185 < ctx5 0.240)",
+    "C_real+v2.0|ctx0": "not run: gate G1 (median dev bestP@R60 0.092 vs A 0.070 (+0.05 needed); no seed met 60/60 on dev; median dev AP ctx0 0.203 < ctx5 0.273)",
+    "D_real+v2.0_reviewed|ctx0": "not run: gate G1 (median dev bestP@R60 0.087 vs A 0.070 (+0.05 needed); no seed met 60/60 on dev; median dev AP ctx0 0.182 < ctx5 0.260)",
+    "A_real_only|ctx0": "not run: gate G1 (no 0-turn cell added; median dev AP ctx0 0.158 < ctx5 0.192)"
+  }
+}
