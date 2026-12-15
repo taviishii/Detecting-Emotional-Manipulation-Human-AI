@@ -10,6 +10,7 @@ Motilal Nehru National Institute of Technology Allahabad, Prayagraj (2026).
 - Shreyas Sherekar (20233565)
 
 **Mentor:** Dr. Komal Gupta, Assistant Professor, Department of CSE
+
 ---
 
 ## Overview
