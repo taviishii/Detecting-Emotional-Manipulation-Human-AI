@@ -3,7 +3,11 @@
 B.Tech Minor Project, Department of Computer Science and Engineering,
 Motilal Nehru National Institute of Technology Allahabad, Prayagraj (2026).
 
-**Team:** Vartika Singh (20233306), Vani Charpe (20233302), Tavishi Sharma (20233577), Shreyas Sherekar (20233565)
+**Team:** 
+Vartika Singh (20233306)
+Vani Charpe (20233302)
+Tavishi Sharma (20233577)
+Shreyas Sherekar (20233565)
 **Mentor:** Dr. Komal Gupta, Assistant Professor, Department of CSE
 
 ---
