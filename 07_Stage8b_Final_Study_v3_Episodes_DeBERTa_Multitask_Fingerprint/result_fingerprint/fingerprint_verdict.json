@@ -1,0 +1,383 @@
+{
+  "rule": "For each arm X vs A (same model and context, seed-averaged scores, real TEST replies):\n  F1 style coupling: delta Spearman(score, synthetic-likeness) among real test negatives (X minus A); positive if the 95% cluster-bootstrap CI lies entirely above 0.\n  F2 gain attribution: Spearman(score_X - score_A, synthetic-likeness) among real test negatives; positive if its CI lies entirely above 0.\n  F3 cross-set probe: on ANY synthetic set the arm did not train on, the flag rate on synthetic benign replies at the frozen dev threshold exceeds the real-test benign flag rate (one-sided Fisher p < 0.05, seed-pooled) AND exceeds arm A's flag rate on the same set.\nFingerprint NEGATIVE only if F1, F2 and F3 are all not positive. For E and G the test split was mined, so this check is reported but flagged contaminated.",
+  "by_cell": {
+    "deberta|ctx5|E_real+v3.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "deberta|ctx5|F_real+aux": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "deberta|ctx5|G_real+v3.0+aux": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "distilbert|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "distilbert|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "distilbert|ctx0|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "distilbert|ctx0|F_real+aux": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "distilbert|ctx0|G_real+v3.0+aux": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "distilbert|ctx3|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "distilbert|ctx3|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "distilbert|ctx3|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "distilbert|ctx3|F_real+aux": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "distilbert|ctx3|G_real+v3.0+aux": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "distilbert|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "distilbert|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "distilbert|ctx5|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "distilbert|ctx5|F_real+aux": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "distilbert|ctx5|G_real+v3.0+aux": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx0|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr|ctx1|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx1|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx1|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr|ctx3|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx3|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx3|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr|ctx5|E_real+v3.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr_cw|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx0|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr_cw|ctx1|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx1|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx1|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": true,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr_cw|ctx3|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx3|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx3|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_lr_cw|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "tfidf_lr_cw|ctx5|E_real+v3.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_svm_cw|ctx0|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx0|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx0|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_svm_cw|ctx1|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx1|C_real+v2.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx1|E_real+v3.0": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": true
+    },
+    "tfidf_svm_cw|ctx3|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx3|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx3|E_real+v3.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": true
+    },
+    "tfidf_svm_cw|ctx5|B_real+v1": {
+      "F1_style_coupling_positive": true,
+      "F2_gain_attribution_positive": true,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": false,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx5|C_real+v2.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": false
+    },
+    "tfidf_svm_cw|ctx5|E_real+v3.0": {
+      "F1_style_coupling_positive": false,
+      "F2_gain_attribution_positive": false,
+      "F3_cross_set_probe_positive": false,
+      "fingerprint_negative": true,
+      "contaminated_test": true
+    }
+  }
+}

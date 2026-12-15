@@ -1,0 +1,77 @@
+{
+  "rule": "Primary question (clean): does v3.0 help on conversations it was not mined from? Grouped CV, DistilBERT, 5 turns, held-out rows from the official TRAIN split only: E (and G) vs A. v3.0 counts as helpful if mean delta AP > 0 with Nadeau-Bengio p < 0.05 and >= 18 of 25 folds positive. Secondary: same test for F vs A (multitask, no synthetic text) and for DeBERTa.",
+  "tests": {
+    "distilbert|E_vs_A": {
+      "clean_delta_ap": 0.0062624331680014265,
+      "nb_p": 0.815498095652441,
+      "folds_positive": 14,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    },
+    "distilbert|G_vs_A": {
+      "clean_delta_ap": 0.004428844985955056,
+      "nb_p": 0.8706859111249371,
+      "folds_positive": 16,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    },
+    "distilbert|F_vs_A": {
+      "clean_delta_ap": -0.011042550520616421,
+      "nb_p": 0.621590312914996,
+      "folds_positive": 9,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": true
+    },
+    "distilbert|G_vs_E": {
+      "clean_delta_ap": -0.0018335881820463684,
+      "nb_p": 0.8864794855770922,
+      "folds_positive": 13,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    },
+    "distilbert|E_vs_B": {
+      "clean_delta_ap": 0.003310790095561006,
+      "nb_p": 0.9078161338471091,
+      "folds_positive": 11,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    },
+    "deberta|E_vs_A": {
+      "clean_delta_ap": 0.018936090749226593,
+      "nb_p": 0.6433716460474384,
+      "folds_positive": 16,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    },
+    "deberta|G_vs_A": {
+      "clean_delta_ap": 0.016738756068089312,
+      "nb_p": 0.6876487965419678,
+      "folds_positive": 16,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    },
+    "deberta|F_vs_A": {
+      "clean_delta_ap": -0.005086468532740889,
+      "nb_p": 0.8826808548509273,
+      "folds_positive": 16,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": true
+    },
+    "deberta|G_vs_E": {
+      "clean_delta_ap": -0.002197334681137282,
+      "nb_p": 0.9386754384436915,
+      "folds_positive": 14,
+      "n_folds": 25,
+      "passes": false,
+      "fingerprint_negative_on_test": false
+    }
+  }
+}

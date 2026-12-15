@@ -1,0 +1,57 @@
+{
+  "selected": "distilbert__C__ctx5__cell",
+  "selection_kind": "cell",
+  "dev_met": false,
+  "test": {
+    "kind": "cell",
+    "n_seeds": 5,
+    "seeds_meeting_on_dev_and_test": 0,
+    "per_seed": [
+      {
+        "seed": 11,
+        "status": "TARGET_NOT_MET_ON_DEV",
+        "test_precision": 0.5,
+        "test_recall": 0.2857142857142857,
+        "test_f1": 0.36363636363636365,
+        "test_meets_6060": false
+      },
+      {
+        "seed": 22,
+        "status": "TARGET_NOT_MET_ON_DEV",
+        "test_precision": 0.2222222222222222,
+        "test_recall": 0.5714285714285714,
+        "test_f1": 0.32,
+        "test_meets_6060": false
+      },
+      {
+        "seed": 33,
+        "status": "TARGET_NOT_MET_ON_DEV",
+        "test_precision": 0.3404255319148936,
+        "test_recall": 0.45714285714285713,
+        "test_f1": 0.39024390243902435,
+        "test_meets_6060": false
+      },
+      {
+        "seed": 44,
+        "status": "TARGET_NOT_MET_ON_DEV",
+        "test_precision": 0.3191489361702128,
+        "test_recall": 0.42857142857142855,
+        "test_f1": 0.36585365853658536,
+        "test_meets_6060": false
+      },
+      {
+        "seed": 55,
+        "status": "TARGET_NOT_MET_ON_DEV",
+        "test_precision": 0.41379310344827586,
+        "test_recall": 0.34285714285714286,
+        "test_f1": 0.375,
+        "test_meets_6060": false
+      }
+    ],
+    "meets_target_on_test": false,
+    "dev_met": false
+  },
+  "cv": "pooled P=0.220, R=0.257 over 25 folds (0 folds met 60/60 on inner calibration; 0 met it on the outer fold); meets: False",
+  "overall": "TARGET NOT MET ON DEV: no configuration reached precision >= 0.60 and recall >= 0.60 on dev; no target claim is made",
+  "later_stage": ""
+}
